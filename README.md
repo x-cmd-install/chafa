@@ -24,6 +24,16 @@ Total: **63,863** lines of code across **190** files in the top 5 languages.
 | Xml | 955 | 0 | 90 | 5 |
 | Sh | 686 | 109 | 171 | 16 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.3 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 1/30 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
+
 ## Source
 
 - **Upstream**: <https://github.com/hpjansson/chafa>
@@ -38,7 +48,7 @@ Total: **63,863** lines of code across **190** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,429 · **Forks**: 133 · **Open issues**: 253 · **Contributors**: 37
+- **Stars**: 5,430 · **Forks**: 132 · **Open issues**: 253 · **Contributors**: 37
 
 ## Totals (cumulative)
 
@@ -48,12 +58,12 @@ Total: **63,863** lines of code across **190** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 1 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 1 | 1 | 1 | 1 | 0 |
-| 90d | 2026-09-01 | 1 | 1 | 1 | 2 | 2 | 0 |
-| last180d | 2026-06-03 | 1 | 4 | 1 | 8 | 6 | 0 |
-| 360d | 2025-12-05 | 3 | 6 | 1 | 16 | 11 | 0 |
-| last720d | 2024-12-10 | 7 | 23 | 1 | 56 | 25 | 507 |
+| 30d | 2026-11-01 | 0 | 1 | 1 | 0 | 0 | 1 |
+| last60d | 2026-10-02 | 0 | 1 | 1 | 1 | 1 | 7 |
+| 90d | 2026-09-02 | 1 | 1 | 1 | 2 | 2 | 83 |
+| last180d | 2026-06-04 | 1 | 4 | 1 | 8 | 6 | 193 |
+| 360d | 2025-12-06 | 3 | 6 | 1 | 15 | 11 | 248 |
+| last720d | 2024-12-11 | 7 | 23 | 1 | 56 | 25 | 507 |
 
 ## Release assets
 
@@ -61,6 +71,25 @@ Total: **63,863** lines of code across **190** files in the top 5 languages.
 |-------|-----:|--------|
 | [chafa-1.18.3.tar.xz](https://github.com/hpjansson/chafa/releases/download/1.18.3/chafa-1.18.3.tar.xz) | 1.0 MiB | `other` |
 | [chafa-1.18.3.tar.xz.asc](https://github.com/hpjansson/chafa/releases/download/1.18.3/chafa-1.18.3.tar.xz.asc) | 488 B | `other` |
+
+## Distribution status
+
+Reported by **171** distros on [repology.org](https://repology.org/project/chafa). **52** are ✅ on the latest upstream release, **109** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.18.2` | ⚠️ outdated |
+| Debian 14 | `1.18.2` | ⚠️ outdated |
+| Debian 13 | `1.14.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.18.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.14.0` | ⚠️ outdated |
+| Arch | `1.18.3` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `1.18.3` | ✅ latest |
+| Nix unstable | `1.18.3` | ✅ latest |
+| Void | `1.18.3` | ✅ latest |
+| Alpine edge | `1.18.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.18.3` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +100,4 @@ Install metadata for chafa lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:19:50Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:59:58Z._
