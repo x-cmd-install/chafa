@@ -1,3 +1,42 @@
+- repo: parrot
+  subrepo: parrot/main
+  srcname: chafa
+  binnames:
+    - chafa
+    - libchafa0t64
+    - libchafa-dev
+  visiblename: chafa
+  version: 1.14.5
+  origversion: 1.14.5-1
+  status: outdated
+  maintainers:
+    - lumin@debian.org
+  categories:
+    - misc
+- repo: pclinuxos
+  srcname: chafa
+  visiblename: chafa
+  version: 1.18.0
+  origversion: 1.18.0-1pclos2026
+  status: outdated
+  summary: Image-to-text converter for terminal
+  categories:
+    - System/Libraries
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: chafa
+  binnames:
+    - chafa
+    - libchafa0t64
+    - libchafa-dev
+  visiblename: chafa
+  version: 1.18.2
+  origversion: 1.18.2-1
+  status: outdated
+  maintainers:
+    - lumin@debian.org
+  categories:
+    - misc
 - repo: aerynos
   srcname: chafa
   visiblename: chafa
@@ -8,13 +47,6 @@
   licenses:
     - LGPL-3.0
     - GPL-3.0
-- repo: homebrew
-  srcname: chafa
-  visiblename: chafa
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Versatile and fast Unicode/ASCII/ANSI graphics renderer
 - repo: alpine_3_18
   subrepo: community
   srcname: chafa
@@ -275,6 +307,18 @@
     - knuxify@gmail.com
   licenses:
     - LGPL-3.0-or-later
+- repo: aosc
+  srcname: app-utils/chafa
+  binname: chafa
+  visiblename: chafa
+  version: 1.16.2
+  origversion: 1.16.2-2
+  status: outdated
+  summary: Image-to-text converter for terminal emulators
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
 - repo: alpine_3_22
   subrepo: community
   srcname: chafa
@@ -288,21 +332,6 @@
     - knuxify@gmail.com
   licenses:
     - LGPL-3.0-or-later
-- repo: kali_rolling
-  subrepo: main
-  srcname: chafa
-  binnames:
-    - chafa
-    - libchafa0t64
-    - libchafa-dev
-  visiblename: chafa
-  version: 1.18.2
-  origversion: 1.18.2-1
-  status: outdated
-  maintainers:
-    - lumin@debian.org
-  categories:
-    - misc
 - repo: alpine_3_22
   subrepo: community
   srcname: chafa
@@ -420,6 +449,19 @@
     - knuxify@gmail.com
   licenses:
     - LGPL-3.0-or-later
+- repo: apertis_v2024
+  subrepo: v2024/development
+  srcname: chafa
+  binnames:
+    - chafa
+    - libchafa0
+    - libchafa-dev
+  visiblename: chafa
+  version: 1.12.4
+  origversion: 1.12.4-1+apertis0
+  status: outdated
+  maintainers:
+    - lumin@debian.org
 - repo: alpine_3_24
   subrepo: community
   srcname: chafa
@@ -483,6 +525,117 @@
   summary: Zsh completions for chafa
   maintainers:
     - knuxify@gmail.com
+  licenses:
+    - LGPL-3.0-or-later
+- repo: homebrew
+  srcname: chafa
+  visiblename: chafa
+  version: 1.18.3
+  origversion: null
+  status: newest
+  summary: Versatile and fast Unicode/ASCII/ANSI graphics renderer
+- repo: alpine_3_25
+  subrepo: community
+  srcname: chafa
+  binname: chafa
+  visiblename: chafa
+  version: 1.18.2
+  origversion: 1.18.2-r2
+  status: outdated
+  summary: Terminal graphics for the 21st century
+  maintainers:
+    - alpine@uart.sh
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: chafa
+  binname: chafa-bash-completion
+  visiblename: chafa-bash-completion
+  version: 1.18.2
+  origversion: 1.18.2-r2
+  status: outdated
+  summary: Bash completions for chafa
+  maintainers:
+    - alpine@uart.sh
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: chafa
+  binname: chafa-dev
+  visiblename: chafa-dev
+  version: 1.18.2
+  origversion: 1.18.2-r2
+  status: outdated
+  summary: Terminal graphics for the 21st century (development files)
+  maintainers:
+    - alpine@uart.sh
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: chafa
+  binname: chafa-doc
+  visiblename: chafa-doc
+  version: 1.18.2
+  origversion: 1.18.2-r2
+  status: outdated
+  summary: Terminal graphics for the 21st century (documentation)
+  maintainers:
+    - alpine@uart.sh
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: chafa
+  binname: chafa-fish-completion
+  visiblename: chafa-fish-completion
+  version: 1.18.2
+  origversion: 1.18.2-r2
+  status: outdated
+  summary: Fish completions for chafa
+  maintainers:
+    - alpine@uart.sh
+  licenses:
+    - LGPL-3.0-or-later
+- repo: apertis_v2025
+  subrepo: v2025/development
+  srcname: chafa
+  binnames:
+    - chafa
+    - libchafa0
+    - libchafa-dev
+  visiblename: chafa
+  version: 1.12.4
+  origversion: 1.12.4-1+apertis0
+  status: outdated
+  maintainers:
+    - lumin@debian.org
+- repo: alpine_3_25
+  subrepo: community
+  srcname: chafa
+  binname: chafa-libs
+  visiblename: chafa-libs
+  version: 1.18.2
+  origversion: 1.18.2-r2
+  status: outdated
+  summary: Terminal graphics for the 21st century (libraries)
+  maintainers:
+    - alpine@uart.sh
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: chafa
+  binname: chafa-zsh-completion
+  visiblename: chafa-zsh-completion
+  version: 1.18.2
+  origversion: 1.18.2-r2
+  status: outdated
+  summary: Zsh completions for chafa
+  maintainers:
+    - alpine@uart.sh
   licenses:
     - LGPL-3.0-or-later
 - repo: alpine_edge
@@ -618,44 +771,6 @@
     - LGPLv3+
   categories:
     - Graphics
-- repo: aosc
-  srcname: app-utils/chafa
-  binname: chafa
-  visiblename: chafa
-  version: 1.16.2
-  origversion: 1.16.2-2
-  status: outdated
-  summary: Image-to-text converter for terminal emulators
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: apertis_v2024
-  subrepo: v2024/development
-  srcname: chafa
-  binnames:
-    - chafa
-    - libchafa0
-    - libchafa-dev
-  visiblename: chafa
-  version: 1.12.4
-  origversion: 1.12.4-1+apertis0
-  status: outdated
-  maintainers:
-    - lumin@debian.org
-- repo: apertis_v2025
-  subrepo: v2025/development
-  srcname: chafa
-  binnames:
-    - chafa
-    - libchafa0
-    - libchafa-dev
-  visiblename: chafa
-  version: 1.12.4
-  origversion: 1.12.4-1+apertis0
-  status: outdated
-  maintainers:
-    - lumin@debian.org
 - repo: apertis_v2026
   subrepo: v2026/development
   srcname: chafa
@@ -705,6 +820,13 @@
     - chocobo1@aur
   licenses:
     - LGPL-3.0-or-later
+- repo: homebrew
+  srcname: chafa
+  visiblename: chafa
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Versatile and fast Unicode/ASCII/ANSI graphics renderer
 - repo: artix
   subrepo: world
   srcname: chafa
@@ -985,21 +1107,6 @@
     - lumin@debian.org
   categories:
     - graphics
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: chafa
-  binnames:
-    - chafa
-    - libchafa0t64
-    - libchafa-dev
-  visiblename: chafa
-  version: 1.18.2
-  origversion: 1.18.2-1
-  status: outdated
-  maintainers:
-    - lumin@debian.org
-  categories:
-    - misc
 - repo: epel_8
   srcname: chafa
   visiblename: chafa
@@ -1134,24 +1241,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: chafa
-  binnames:
-    - chafa
-    - chafa-libs
-    - chafa-static
-    - chafa-devel
-    - chafa-doc
-  visiblename: chafa
-  version: 1.14.5
-  origversion: 1.14.5-3.fc43
-  status: legacy
-  summary: Image-to-text converter for terminal
-  licenses:
-    - LGPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: chafa
   binnames:
@@ -1169,7 +1258,7 @@
     - LGPL-3.0-or-later
   categories:
     - Unspecified
-- repo: fedora_44
+- repo: fedora_43
   subrepo: release
   srcname: chafa
   binnames:
@@ -1180,7 +1269,7 @@
     - chafa-doc
   visiblename: chafa
   version: 1.14.5
-  origversion: 1.14.5-5.fc44
+  origversion: 1.14.5-3.fc43
   status: legacy
   summary: Image-to-text converter for terminal
   licenses:
@@ -1200,6 +1289,36 @@
   version: 1.18.3
   origversion: 1.18.3-1.fc44
   status: newest
+  summary: Image-to-text converter for terminal
+  licenses:
+    - LGPL-3.0-or-later
+  categories:
+    - Unspecified
+- repo: nix_stable_25_11
+  srcname: chafa
+  visiblename: chafa
+  version: 1.18.0
+  origversion: null
+  status: outdated
+  summary: Terminal graphics for the 21st century
+  maintainers:
+    - mog-lists@rldn.net
+    - prc.zhao@outlook.com
+  licenses:
+    - LGPL-3.0-or-later
+- repo: fedora_44
+  subrepo: release
+  srcname: chafa
+  binnames:
+    - chafa
+    - chafa-libs
+    - chafa-static
+    - chafa-devel
+    - chafa-doc
+  visiblename: chafa
+  version: 1.14.5
+  origversion: 1.14.5-5.fc44
+  status: legacy
   summary: Image-to-text converter for terminal
   licenses:
     - LGPL-3.0-or-later
@@ -1300,13 +1419,21 @@
   status: newest
   categories:
     - media-gfx
-- repo: homebrew
+- repo: kali_rolling
+  subrepo: main
   srcname: chafa
+  binnames:
+    - chafa
+    - libchafa0t64
+    - libchafa-dev
   visiblename: chafa
-  version: 1.18.3
-  origversion: null
-  status: newest
-  summary: Versatile and fast Unicode/ASCII/ANSI graphics renderer
+  version: 1.18.2
+  origversion: 1.18.2-1
+  status: outdated
+  maintainers:
+    - lumin@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: media-gfx/chafa
   visiblename: media-gfx/chafa
@@ -1502,10 +1629,10 @@
     - prc.zhao@outlook.com
   licenses:
     - LGPL-3.0-or-later
-- repo: nix_stable_25_11
+- repo: nix_stable_26_05
   srcname: chafa
   visiblename: chafa
-  version: 1.18.0
+  version: 1.18.2
   origversion: null
   status: outdated
   summary: Terminal graphics for the 21st century
@@ -1514,12 +1641,12 @@
     - prc.zhao@outlook.com
   licenses:
     - LGPL-3.0-or-later
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: chafa
   visiblename: chafa
-  version: 1.18.2
+  version: 1.18.3
   origversion: null
-  status: outdated
+  status: newest
   summary: Terminal graphics for the 21st century
   maintainers:
     - mog-lists@rldn.net
@@ -1684,32 +1811,6 @@
     - LGPL-3.0-or-later
   categories:
     - Amusements/Toys/Graphics
-- repo: parabola
-  subrepo: extra
-  srcname: chafa
-  binname: chafa
-  visiblename: chafa
-  version: 1.18.3
-  origversion: 1.18.3-1
-  status: newest
-  summary: Image-to-text converter supporting a wide range of symbols and palettes, transparency, animations, etc.
-  licenses:
-    - LGPL-3.0-or-later
-- repo: parrot
-  subrepo: parrot/main
-  srcname: chafa
-  binnames:
-    - chafa
-    - libchafa0t64
-    - libchafa-dev
-  visiblename: chafa
-  version: 1.14.5
-  origversion: 1.14.5-1
-  status: outdated
-  maintainers:
-    - lumin@debian.org
-  categories:
-    - misc
 - repo: parrot
   subrepo: parrot-updates/main
   srcname: chafa
@@ -1725,15 +1826,6 @@
     - lumin@debian.org
   categories:
     - misc
-- repo: pclinuxos
-  srcname: chafa
-  visiblename: chafa
-  version: 1.18.0
-  origversion: 1.18.0-1pclos2026
-  status: outdated
-  summary: Image-to-text converter for terminal
-  categories:
-    - System/Libraries
 - repo: pisi_main
   subrepo: main
   srcname: util/misc/chafa
