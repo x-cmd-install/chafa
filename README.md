@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 1 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-14 | 0 | 1 | 3 | 0 | 1 | 3 |
-| 90d | 2026-09-14 | 1 | 1 | 3 | 1 | 3 | 83 |
-| last180d | 2026-06-16 | 1 | 2 | 3 | 7 | 7 | 192 |
-| 360d | 2025-12-18 | 3 | 4 | 3 | 14 | 12 | 248 |
-| last720d | 2024-12-23 | 7 | 23 | 3 | 56 | 26 | 506 |
+| 30d | 2026-11-14 | 0 | 1 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-15 | 0 | 1 | 3 | 0 | 1 | 3 |
+| 90d | 2026-09-15 | 1 | 1 | 3 | 1 | 3 | 83 |
+| last180d | 2026-06-17 | 1 | 2 | 3 | 7 | 7 | 192 |
+| 360d | 2025-12-19 | 3 | 4 | 3 | 14 | 12 | 248 |
+| last720d | 2024-12-24 | 7 | 23 | 3 | 56 | 26 | 504 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for chafa lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:15:48Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:28:35Z._
