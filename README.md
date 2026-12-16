@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,469 · **Forks**: 137 · **Open issues**: 254 · **Contributors**: 37
+- **Stars**: 5,471 · **Forks**: 137 · **Open issues**: 254 · **Contributors**: 37
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-16 | 0 | 1 | 3 | 0 | 1 | 3 |
-| 90d | 2026-09-16 | 1 | 1 | 3 | 1 | 3 | 83 |
-| last180d | 2026-06-18 | 1 | 2 | 3 | 7 | 7 | 192 |
-| 360d | 2025-12-20 | 3 | 4 | 3 | 14 | 12 | 248 |
-| last720d | 2024-12-25 | 7 | 23 | 3 | 56 | 26 | 504 |
+| 30d | 2026-11-16 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-17 | 0 | 1 | 3 | 0 | 1 | 3 |
+| 90d | 2026-09-17 | 1 | 1 | 3 | 1 | 3 | 83 |
+| last180d | 2026-06-19 | 1 | 2 | 3 | 7 | 6 | 192 |
+| 360d | 2025-12-21 | 3 | 4 | 3 | 14 | 12 | 248 |
+| last720d | 2024-12-26 | 7 | 23 | 3 | 56 | 26 | 504 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for chafa lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:46:12Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:58:43Z._
