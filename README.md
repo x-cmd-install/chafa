@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,497 · **Forks**: 141 · **Open issues**: 254 · **Contributors**: 37
+- **Stars**: 5,498 · **Forks**: 142 · **Open issues**: 254 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 63 · **Open PRs**: 4 · **Closed issues**: 199 · **Open issues**: 55 · **Commits**: 1881
+- **Releases**: 34 · **Merged PRs**: 63 · **Open PRs**: 5 · **Closed issues**: 199 · **Open issues**: 55 · **Commits**: 1881
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-27 | 0 | 1 | 4 | 0 | 1 | 3 |
-| 90d | 2026-09-27 | 0 | 1 | 4 | 1 | 2 | 35 |
-| last180d | 2026-06-29 | 1 | 1 | 4 | 5 | 5 | 190 |
-| 360d | 2025-12-31 | 3 | 4 | 4 | 14 | 12 | 239 |
-| last720d | 2025-01-05 | 7 | 23 | 4 | 54 | 26 | 503 |
+| 30d | 2026-11-27 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last60d | 2026-10-28 | 0 | 1 | 5 | 0 | 1 | 1 |
+| 90d | 2026-09-28 | 0 | 1 | 5 | 1 | 2 | 8 |
+| last180d | 2026-06-30 | 1 | 1 | 5 | 5 | 5 | 189 |
+| 360d | 2026-01-01 | 3 | 4 | 5 | 14 | 12 | 239 |
+| last720d | 2025-01-06 | 7 | 23 | 5 | 54 | 26 | 502 |
 
 ## Release assets
 
@@ -71,6 +71,25 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [chafa-1.18.3.tar.xz](https://github.com/hpjansson/chafa/releases/download/1.18.3/chafa-1.18.3.tar.xz) | 1.0 MiB | `other` |
 | [chafa-1.18.3.tar.xz.asc](https://github.com/hpjansson/chafa/releases/download/1.18.3/chafa-1.18.3.tar.xz.asc) | 488 B | `other` |
+
+## Distribution status
+
+Reported by **178** distros on [repology.org](https://repology.org/project/chafa). **57** are ✅ on the latest upstream release, **110** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.18.3` | ✅ latest |
+| Debian 14 | `1.18.3` | ✅ latest |
+| Debian 13 | `1.14.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.18.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.14.0` | ⚠️ outdated |
+| Arch | `1.18.3` | ✅ latest |
+| Homebrew | `1.18.3` | ✅ latest |
+| Fedora rawhide | `1.18.3` | ✅ latest |
+| Nix unstable | `1.18.3` | ✅ latest |
+| Void | `1.18.3` | ✅ latest |
+| Alpine edge | `1.18.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.18.3` | ✅ latest |
 
 ## Improve this data
 
@@ -81,4 +100,4 @@ Install metadata for chafa lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:43:37Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:43:22Z._
