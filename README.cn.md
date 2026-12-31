@@ -26,13 +26,13 @@ x install chafa
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.3 / 10**
+总评分: **5.5 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 1/30 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (2/10) — Found 6/30 approved changesets -- score normalized to 2
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install chafa
 
 ## 流行度
 
-- **Star**: 5,500 · **Fork**: 145 · **开放 issue**: 254 · **贡献者**: 41
+- **Star**: 5,501 · **Fork**: 145 · **开放 issue**: 254 · **贡献者**: 41
 
 ## 累计统计
 
-- **发布数**: 34 · **已合并 PR**: 68 · **开放 PR**: 5 · **已关闭 issue**: 201 · **开放 issue**: 53 · **提交数**: 1886
+- **发布数**: 34 · **已合并 PR**: 68 · **开放 PR**: 6 · **已关闭 issue**: 201 · **开放 issue**: 53 · **提交数**: 1886
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 5 | 4 | 0 | 1 | 4 |
-| last60d | 2026-10-31 | 0 | 6 | 5 | 0 | 1 | 6 |
-| 90d | 2026-10-01 | 0 | 6 | 5 | 1 | 2 | 13 |
-| last180d | 2026-07-03 | 1 | 6 | 5 | 5 | 4 | 194 |
-| 360d | 2026-01-04 | 3 | 9 | 5 | 15 | 11 | 244 |
-| last720d | 2025-01-09 | 7 | 28 | 5 | 55 | 24 | 504 |
+| 30d | 2026-12-01 | 0 | 5 | 5 | 0 | 1 | 4 |
+| last60d | 2026-11-01 | 0 | 6 | 6 | 0 | 1 | 6 |
+| 90d | 2026-10-02 | 0 | 6 | 6 | 1 | 2 | 13 |
+| last180d | 2026-07-04 | 1 | 6 | 6 | 5 | 4 | 194 |
+| 360d | 2026-01-05 | 3 | 9 | 6 | 15 | 11 | 244 |
+| last720d | 2025-01-10 | 7 | 27 | 6 | 55 | 24 | 503 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ chafa 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:12:20Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:09:36Z._

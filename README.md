@@ -26,13 +26,13 @@ Total: **63,979** lines of code across **191** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.3 / 10**
+Overall score: **5.5 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 1/30 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (2/10) — Found 6/30 approved changesets -- score normalized to 2
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,500 · **Forks**: 145 · **Open issues**: 254 · **Contributors**: 41
+- **Stars**: 5,501 · **Forks**: 145 · **Open issues**: 254 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 68 · **Open PRs**: 5 · **Closed issues**: 201 · **Open issues**: 53 · **Commits**: 1886
+- **Releases**: 34 · **Merged PRs**: 68 · **Open PRs**: 6 · **Closed issues**: 201 · **Open issues**: 53 · **Commits**: 1886
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 5 | 4 | 0 | 1 | 4 |
-| last60d | 2026-10-31 | 0 | 6 | 5 | 0 | 1 | 6 |
-| 90d | 2026-10-01 | 0 | 6 | 5 | 1 | 2 | 13 |
-| last180d | 2026-07-03 | 1 | 6 | 5 | 5 | 4 | 194 |
-| 360d | 2026-01-04 | 3 | 9 | 5 | 15 | 11 | 244 |
-| last720d | 2025-01-09 | 7 | 28 | 5 | 55 | 24 | 504 |
+| 30d | 2026-12-01 | 0 | 5 | 5 | 0 | 1 | 4 |
+| last60d | 2026-11-01 | 0 | 6 | 6 | 0 | 1 | 6 |
+| 90d | 2026-10-02 | 0 | 6 | 6 | 1 | 2 | 13 |
+| last180d | 2026-07-04 | 1 | 6 | 6 | 5 | 4 | 194 |
+| 360d | 2026-01-05 | 3 | 9 | 6 | 15 | 11 | 244 |
+| last720d | 2025-01-10 | 7 | 27 | 6 | 55 | 24 | 503 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for chafa lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:12:20Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:09:34Z._
