@@ -14,15 +14,15 @@ x install chafa
 
 ## Code insight
 
-Total: **63,979** lines of code across **191** files in the top 5 languages.
+Total: **64,016** lines of code across **191** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 42,649 | 7,218 | 8,730 | 85 |
+| C | 42,665 | 7,222 | 8,734 | 85 |
 | CHeader | 17,607 | 7,324 | 1,660 | 82 |
 | Css | 994 | 73 | 176 | 2 |
 | Xml | 987 | 0 | 95 | 5 |
-| Sh | 710 | 117 | 180 | 17 |
+| Sh | 726 | 122 | 185 | 17 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.18.3` (2026-09-23)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 5,501 · **Forks**: 145 · **Open issues**: 254 · **Contributors**: 41
+- **Stars**: 5,500 · **Forks**: 145 · **Open issues**: 254 · **Contributors**: 43
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 68 · **Open PRs**: 6 · **Closed issues**: 201 · **Open issues**: 53 · **Commits**: 1886
+- **Releases**: 34 · **Merged PRs**: 70 · **Open PRs**: 4 · **Closed issues**: 201 · **Open issues**: 53 · **Commits**: 1891
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 5 | 5 | 0 | 1 | 4 |
-| last60d | 2026-11-01 | 0 | 6 | 6 | 0 | 1 | 6 |
-| 90d | 2026-10-02 | 0 | 6 | 6 | 1 | 2 | 13 |
-| last180d | 2026-07-04 | 1 | 6 | 6 | 5 | 4 | 194 |
-| 360d | 2026-01-05 | 3 | 9 | 6 | 15 | 11 | 244 |
-| last720d | 2025-01-10 | 7 | 27 | 6 | 55 | 24 | 503 |
+| 30d | 2026-12-02 | 0 | 6 | 3 | 0 | 1 | 9 |
+| last60d | 2026-11-02 | 0 | 8 | 4 | 0 | 1 | 11 |
+| 90d | 2026-10-03 | 0 | 8 | 4 | 0 | 2 | 18 |
+| last180d | 2026-07-05 | 1 | 8 | 4 | 5 | 4 | 199 |
+| 360d | 2026-01-06 | 3 | 11 | 4 | 15 | 11 | 249 |
+| last720d | 2025-01-11 | 7 | 29 | 4 | 55 | 24 | 508 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for chafa lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:09:34Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:40:03Z._
